@@ -41,7 +41,7 @@ A merge to `main` tags a patch release and GoReleaser publishes it. Commits that
 
 ## SonarCloud
 
-This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_scrambler`.
+This repository is scanned by SonarCloud. The SonarCloud organization is `xynova-engineering`. The project key is `xynova-engineering_scrambler`.
 
 SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
 
