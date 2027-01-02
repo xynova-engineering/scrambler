@@ -3,9 +3,9 @@ package scrambler
 import (
 	"errors"
 
-	"github.com/behaviorengineering/scrambler/internal/config"
-	"github.com/behaviorengineering/scrambler/internal/keys"
-	"github.com/behaviorengineering/scrambler/internal/mirror"
+	"github.com/xynova-engineering/scrambler/internal/config"
+	"github.com/xynova-engineering/scrambler/internal/keys"
+	"github.com/xynova-engineering/scrambler/internal/mirror"
 )
 
 // Code names a kind of failure, so callers can act on it without reading the message.

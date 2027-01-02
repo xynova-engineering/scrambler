@@ -12,7 +12,7 @@ import (
 
 	"filippo.io/age"
 
-	"github.com/behaviorengineering/scrambler/internal/config"
+	"github.com/xynova-engineering/scrambler/internal/config"
 )
 
 // Environment variables the lookup reads.

@@ -2,7 +2,7 @@ version: "3"
 
 vars:
   BIN: bin/scrambler{{exeExt}}
-  PKG: github.com/behaviorengineering/scrambler
+  PKG: github.com/xynova-engineering/scrambler
   VERSION:
     sh: git describe --tags --always --dirty 2>/dev/null || echo dev
 

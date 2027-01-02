@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/scrambler/internal/config"
-	"github.com/behaviorengineering/scrambler/internal/keys"
+	"github.com/xynova-engineering/scrambler/internal/config"
+	"github.com/xynova-engineering/scrambler/internal/keys"
 )
 
 func setup(t *testing.T) (Project, string) {

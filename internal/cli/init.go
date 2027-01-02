@@ -5,7 +5,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/behaviorengineering/scrambler/pkg/scrambler"
+	"github.com/xynova-engineering/scrambler/pkg/scrambler"
 )
 
 func newInitCmd(cfg Config) *cobra.Command {

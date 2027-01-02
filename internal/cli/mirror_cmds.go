@@ -8,7 +8,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/behaviorengineering/scrambler/pkg/scrambler"
+	"github.com/xynova-engineering/scrambler/pkg/scrambler"
 )
 
 type operation func(ctx context.Context, p scrambler.Project) (scrambler.Report, error)
