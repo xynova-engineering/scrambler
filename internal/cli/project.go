@@ -7,7 +7,7 @@ import (
 
 	"github.com/spf13/cobra"
 
-	"github.com/behaviorengineering/scrambler/pkg/scrambler"
+	"github.com/xynova-engineering/scrambler/pkg/scrambler"
 )
 
 // mebibyte is the unit of the --max-size flag.

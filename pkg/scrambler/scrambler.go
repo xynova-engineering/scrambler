@@ -10,9 +10,9 @@ import (
 
 	"filippo.io/age"
 
-	"github.com/behaviorengineering/scrambler/internal/config"
-	"github.com/behaviorengineering/scrambler/internal/keys"
-	"github.com/behaviorengineering/scrambler/internal/mirror"
+	"github.com/xynova-engineering/scrambler/internal/config"
+	"github.com/xynova-engineering/scrambler/internal/keys"
+	"github.com/xynova-engineering/scrambler/internal/mirror"
 )
 
 // KeySource says where to look for the private key. See the README for the lookup order.

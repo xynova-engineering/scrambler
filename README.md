@@ -35,7 +35,7 @@ scrambler status    # what is out of sync (--json for machines)
 ## Use as a Go library
 
 ```go
-import "github.com/behaviorengineering/scrambler/pkg/scrambler"
+import "github.com/xynova-engineering/scrambler/pkg/scrambler"
 ```
 
 `Init`, `Encrypt`, `Decrypt`, `Sync` and `Status` take a context and a `Project`, and return a `Report`. Each verb has its own options type. Every error is an `*scrambler.Error`; match its `Code` with `errors.As` (`CodeNotInitialised`, `CodeNoKey`, `CodeWrongKey`, `CodeUnsafeFile`, `CodeTooLarge`, `CodeInvalid`, `CodeFailed`).
@@ -61,7 +61,7 @@ Every merge to `main` that changes the product cuts a patch tag (`vX.Y.Z`) and p
 - A merge whose commits are all `docs:`, `chore:` or `ci:`, or whose subject says `[skip release]`, gets no tag.
 - A merge that only touches agent files (`AGENTS.md`, `CLAUDE.md`, `.claude/`) gets no tag.
 - Cut a minor or major release by running the **Auto patch release** workflow by hand and choosing the bump.
-- Install a tagged build with `go install github.com/behaviorengineering/scrambler/cmd/scrambler@vX.Y.Z`, or download an archive and `checksums.txt` from the release page. `scrambler version` prints the tag either way.
+- Install a tagged build with `go install github.com/xynova-engineering/scrambler/cmd/scrambler@vX.Y.Z`, or download an archive and `checksums.txt` from the release page. `scrambler version` prints the tag either way.
 - Pin a consumer to a tag only after the release workflow has finished green.
 
 ## Licence

@@ -10,10 +10,10 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/behaviorengineering/scrambler/internal/config"
-	"github.com/behaviorengineering/scrambler/internal/hook"
-	"github.com/behaviorengineering/scrambler/internal/keys"
-	"github.com/behaviorengineering/scrambler/internal/mirror"
+	"github.com/xynova-engineering/scrambler/internal/config"
+	"github.com/xynova-engineering/scrambler/internal/hook"
+	"github.com/xynova-engineering/scrambler/internal/keys"
+	"github.com/xynova-engineering/scrambler/internal/mirror"
 )
 
 // InitOptions tune Init.

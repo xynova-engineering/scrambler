@@ -4,8 +4,8 @@ package main
 import (
 	"os"
 
-	"github.com/behaviorengineering/scrambler/internal/buildinfo"
-	"github.com/behaviorengineering/scrambler/internal/cli"
+	"github.com/xynova-engineering/scrambler/internal/buildinfo"
+	"github.com/xynova-engineering/scrambler/internal/cli"
 )
 
 func main() {

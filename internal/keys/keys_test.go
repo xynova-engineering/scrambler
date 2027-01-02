@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/behaviorengineering/scrambler/internal/config"
+	"github.com/xynova-engineering/scrambler/internal/config"
 )
 
 const keyName = "demo"

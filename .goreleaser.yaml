@@ -18,7 +18,7 @@ builds:
       - amd64
       - arm64
     ldflags:
-      - -s -w -X github.com/behaviorengineering/scrambler/internal/buildinfo.Version={{.Version}}
+      - -s -w -X github.com/xynova-engineering/scrambler/internal/buildinfo.Version={{.Version}}
 
 archives:
   - formats: [tar.gz]

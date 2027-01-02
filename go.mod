@@ -1,4 +1,4 @@
-module github.com/behaviorengineering/scrambler
+module github.com/xynova-engineering/scrambler
 
 go 1.27.0
 
